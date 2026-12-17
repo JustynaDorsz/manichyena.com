@@ -118,3 +118,6 @@ h1,h2{font-weight:400;line-height:1.2;overflow-wrap:break-word}
 @media(min-width:768px){.cards{grid-template-columns:1fr 1fr}}
 @media(min-width:1024px){.nav{gap:32px}}
 @media(max-width:1023px){.game.wip::before{background:linear-gradient(to top,rgba(20,24,45,.88),rgba(20,24,45,0) 75%)}}
+.game.shade::before{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(20,24,45,.8),rgba(20,24,45,0) 70%)}
+.game.shade.right::before{background:linear-gradient(to left,rgba(20,24,45,.8),rgba(20,24,45,0) 70%)}
+@media(max-width:1023px){.game.shade::before,.game.shade.right::before{background:linear-gradient(to top,rgba(20,24,45,.88),rgba(20,24,45,0) 75%)}}
