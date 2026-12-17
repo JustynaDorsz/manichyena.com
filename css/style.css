@@ -121,3 +121,5 @@ h1,h2{font-weight:400;line-height:1.2;overflow-wrap:break-word}
 .game.shade::before{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(20,24,45,.8),rgba(20,24,45,0) 70%)}
 .game.shade.right::before{background:linear-gradient(to left,rgba(20,24,45,.8),rgba(20,24,45,0) 70%)}
 @media(max-width:1023px){.game.shade::before,.game.shade.right::before{background:linear-gradient(to top,rgba(20,24,45,.88),rgba(20,24,45,0) 75%)}}
+.game.croptop{overflow:hidden;isolation:isolate}
+.game.croptop .bg{position:absolute;left:0;right:0;bottom:0;height:112.5%;z-index:-1;background:center bottom/cover no-repeat}
