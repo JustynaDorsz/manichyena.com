@@ -8,9 +8,7 @@
 <meta property="og:title" content="Manic Hyena">
 <meta property="og:image" content="https://manichyena.com/images/main_header.jpg">
 <link rel="icon" type="image/png" href="/images/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+<link rel="preload" href="/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -18,8 +16,10 @@
   <div class="wrap">
     <a href="/"><img src="/images/logo.png" alt="Manic Hyena" width="216" height="78"></a>
     <ul class="nav">
+        <li><a href="/#games">Games</a></li>
+        <li><a href="/vicious-sisters/">Vicious Sisters</a></li>
+        <li><a href="/our-story/">Our Story</a></li>
         <li><a href="mailto:manichyenagames@gmail.com">Contact</a></li>
-        <li><a href="/our-story/">OUR STORY</a></li>
     </ul>
     <button class="menu-btn" aria-label="Open Menu" onclick="document.getElementById('menu').classList.add('open')"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
   </div>
@@ -29,8 +29,10 @@
       <button class="menu-btn" aria-label="Close Menu" onclick="document.getElementById('menu').classList.remove('open')"><svg viewBox="0 0 24 24"><path d="M5.6 4.2 12 10.6l6.4-6.4 1.4 1.4-6.4 6.4 6.4 6.4-1.4 1.4-6.4-6.4-6.4 6.4-1.4-1.4 6.4-6.4-6.4-6.4z"/></svg></button>
     </div>
     <ul>
+        <li><a href="/#games">Games</a></li>
+        <li><a href="/vicious-sisters/">Vicious Sisters</a></li>
+        <li><a href="/our-story/">Our Story</a></li>
         <li><a href="mailto:manichyenagames@gmail.com">Contact</a></li>
-        <li><a href="/our-story/">OUR STORY</a></li>
     </ul>
   </div>
 </header>
@@ -41,43 +43,91 @@
     <h2 class="title">Hello, Cat Seeker</h2>
     <p class="lead">We make games about cats because we like cats.</p>
   </section>
+
+  <section class="section game wip" style="background-image:url(/images/vicious-sisters/forest-circle.jpg)">
+    <div class="wrap">
+      <div class="text">
+        <div class="badge">What we're working on now</div>
+        <h2 class="title">Vicious Sisters</h2>
+        <p class="meta">Co-op &middot; 1 to 5 players &middot; Not out yet</p>
+        <p class="lead">You're a witch with a small potion business.</p>
+        <a class="btn solid" href="/vicious-sisters/">Take a look</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="games">
+    <h2>Our games</h2>
+    <p>Everything we've released so far. All of it is on Steam.</p>
+  </section>
+
   <section class="section game right" style="background-image:url(/images/hidden-paws.jpg)">
     <div class="wrap">
       <div class="text">
-        <div class="badge">OUR FIRST GAME</div>
+        <div class="badge">Our first game</div>
         <h2 class="title">Hidden Paws</h2>
+        <p class="meta">Hidden object &middot; Casual &middot; Single-player</p>
         <p class="lead">It was Christmas. All the gifts were given and lots of food was eaten. My sister and I had an idea for a minimal game about little kittens hidden on snowy islands.</p>
-        <a class="btn" href="https://store.steampowered.com/app/816490/Hidden_Paws/">CHECK IT OUT</a>
+        <a class="btn" href="https://store.steampowered.com/app/816490/Hidden_Paws/">View on Steam</a>
       </div>
     </div>
   </section>
   <section class="section game" style="background-image:url(/images/hidden-paws-mystery.jpg)">
     <div class="wrap">
       <div class="text">
-        <div class="badge">THE STRANGEST ISLES</div>
+        <div class="badge">The strangest isles</div>
         <h2 class="title">Hidden Paws Mystery</h2>
+        <p class="meta">Hidden object &middot; Casual &middot; Single-player</p>
         <p class="lead">For our second game we wanted to make something very different. But still with cats.</p>
-        <a class="btn" href="https://store.steampowered.com/app/937850/Hidden_Paws_Mystery/">CHECK IT OUT</a>
+        <a class="btn" href="https://store.steampowered.com/app/937850/Hidden_Paws_Mystery/">View on Steam</a>
       </div>
     </div>
   </section>
   <section class="section game right" style="background-image:url(/images/sandmade.jpg)">
     <div class="wrap">
       <div class="text">
-        <div class="badge">LOGIC</div>
+        <div class="badge">Logic</div>
         <h2 class="title">Sandmade</h2>
+        <p class="meta">Puzzle &middot; Casual &middot; Single-player</p>
         <p class="lead">This one is unique. No cats.</p>
-        <a class="btn" href="https://store.steampowered.com/app/851730/Sandmade/">CHECK IT OUT</a>
+        <a class="btn" href="https://store.steampowered.com/app/851730/Sandmade/">View on Steam</a>
       </div>
     </div>
   </section>
   <section class="section game" style="background-image:url(/images/summer-paws.jpg)">
     <div class="wrap">
       <div class="text">
-        <div class="badge">MAGICAL DAYS</div>
+        <div class="badge">Magical days</div>
         <h2 class="title">Summer Paws</h2>
-        <p class="lead">Our newest title. Beautiful sunny islands and a lot of cats. And magic!</p>
-        <a class="btn" href="https://store.steampowered.com/app/1150460/Summer_Paws/">CHECK IT OUT</a>
+        <p class="meta">Hidden object &middot; Casual &middot; Single-player</p>
+        <p class="lead">Beautiful sunny islands and a lot of cats. And magic!</p>
+        <a class="btn" href="https://store.steampowered.com/app/1150460/Summer_Paws/">View on Steam</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="more">
+    <div class="wrap">
+      <h2 class="title">More games</h2>
+      <div class="cards">
+        <div class="card">
+          <a href="https://store.steampowered.com/app/4300660/Fire_Pit_Throw_Things_Into_The_Fire/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300660/8f6f9763f9283c9ffedc4692e3e87d998f7c93ad/header.jpg" alt="Fire Pit: Throw Things Into The Fire" width="460" height="215" loading="lazy" onerror="this.remove()"></a>
+          <div class="in">
+            <h3>Fire Pit: Throw Things Into The Fire</h3>
+            <p class="meta">Casual &middot; Simulation &middot; Single-player or online co-op</p>
+            <p class="desc grow">The world doesn't deserve to exist. Nothing matters anyway. Destroy and burn things alone. Or get your nihilistic friends and throw things into the fire together.</p>
+            <a class="btn" href="https://store.steampowered.com/app/4300660/Fire_Pit_Throw_Things_Into_The_Fire/">View on Steam</a>
+          </div>
+        </div>
+        <div class="card">
+          <a href="https://store.steampowered.com/app/2131350/My_Coworker_is_an_Idiot/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2131350/header.jpg" alt="My Coworker is an Idiot" width="460" height="215" loading="lazy" onerror="this.remove()"></a>
+          <div class="in">
+            <h3>My Coworker is an Idiot</h3>
+            <p class="meta">Action &middot; Simulation &middot; Single-player or co-op</p>
+            <p class="desc grow">Together with Steve, your coworker, deliver glass to the construction site. Try not to damage the city too much.</p>
+            <a class="btn" href="https://store.steampowered.com/app/2131350/My_Coworker_is_an_Idiot/">View on Steam</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
